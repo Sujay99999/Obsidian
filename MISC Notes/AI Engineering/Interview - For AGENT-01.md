@@ -55,4 +55,19 @@ Ans.
 		- In general, the best way to put this is "An agent is a Model in a Loop". 
 		- One of the key differences between the Agent and Individual calls to the Augmented LLM is that Agent has the capability to Execute tool calls, call APIs which will impact the environment in which the agent resides where as the LLM is only the Brain behind the actions i.e., Which action is the Right action
 		- This is generally known as ReAct loop which is "Reasoning + Action", where Augmented LLM calls come under the Reasoning component and the Software/ Agent Harness, tools, etc come under Action component
-		- And yes, 
+		- And yes, As models become better, they start excelling within the reasoning component, that is, accurate tool calling, understanding the environment in a much better manner, breaking down complex tasks, etc. But all the actions which are generally the tool calls, API calls, which produce real impact to the environment, come under the action component, and LLM cannot do it, hence an agent always is considered as an model within a loop.
+	- Explain what additional system components may be required to build a functioning agent and how their responsibilities differ from the responsibilities of the model
+		- This component is generally termed as "Software Harness/ Agent Harness".
+		- It involves components such as 
+			- Maintaining the Runtime for the Tool calls
+			- Memory and State management for persisting the history of Reasoning + Actions already taken
+			- GuardRails for enforcing the permissions/ validations for the actions directed from the LLM
+			- Monitoring 
+	- Would replacing the model with a more capable model necessarily make the resulting agent system more reliable?
+		- Not necessarily; Yes, the reasoning from the LLM can become much better, but it has be supported by the Agent harness as well
+
+
+ > ### **Q1.3 — Identifying the boundary of autonomy**
+> 
+> ### **Q1.3 — Identifying the boundary of autonomy**
+ >
