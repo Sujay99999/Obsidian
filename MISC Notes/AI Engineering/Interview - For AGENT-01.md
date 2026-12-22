@@ -67,7 +67,25 @@ Ans.
 		- Not necessarily; Yes, the reasoning from the LLM can become much better, but it has be supported by the Agent harness as well
 
 
- > ### **Q1.3 — Identifying the boundary of autonomy**
-> 
-> ### **Q1.3 — Identifying the boundary of autonomy**
- >
+ >**Q1.3 — Identifying the boundary of autonomy**
+> Consider the following three systems:
+ >Classify each system and justify your classification. In System B, the LLM's classification determines which execution branch is taken. Does that make it an agent?
+   Explain what distinguishes System B from System C and whether the boundary between workflows and agents is always clear.
+
+Ans:
+- In System B, the LLM's classification determines which execution branch is taken. Does that make it an agent?
+	- Not exactly; Agent is always a loop, where it has the autonomy to execute the loop until the Stop signal is obtained from the environment post the changes
+	- In B, the model simply decides which path of actions to be taken, which plays the role of "Routing logic" and the output of the next steps doesnt impact the Next runs/ LLM calls
+- Explain what distinguishes System B from System C and whether the boundary between workflows and agents is always clear.
+	- System B is considered as a "Routing based workflow", which helps us to provide specialized prompts/ steps for the task after initial triage.
+	- Whereas the System C is a Agent, where the execution results are again parsed by the LLM to determine the right set of next steps until the task resolution signal is received by the LLM
+
+>**Q2.1 — Agent execution lifecycle** A coding agent receives the following instruction:
+
+> Investigate why the application's authentication tests are failing and propose a fix.
+
+The system has tools to read files, search the repository, edit files and execute tests.
+
+Walk me through how the agent might execute this task from initialization to termination.
+
+Explain what happens between consecutive model invocations, how tool execution interacts with the model, and how the system determines what to do next.
