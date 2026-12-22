@@ -123,7 +123,7 @@ Ans:
 	- Step 4:
 		- This tool call, which is generally associated with an external entity, change, results in a change within the environment.
 	- Step 5:
-		- Once the tool call is successful, the changes in the environment are observed by the LLM, which is captured and recorded into the existing context.
+		- Once the tool call is successful, the results of the tool calls are picked up by the LLM, which is captured and recorded into the existing context.
 	- Step 6:
 		- Now, based on the new observations and the existing context state, the LLM decides whether to perform new tool calls or halt the execution loop.
 
@@ -151,9 +151,9 @@ Ans:
 		- If the answer for the above question gives the answer as the decisions 
 			- Can be decided using deterministic code, 
 				- Then we do not even require a workflow or an agent. A simple piece of code with proper condition checks can be used as the classification routing component.
-			- Requires Static LLM calls
+			- Needs to perform Application bound actions
 				- Then we can construct a simple "Routing based workflow";
-			- Requires Dynamic tool calls
+			- Requires Dynamic steps to achieve the goal
 				- Then we need to construct a Agent
 				- This might be a overkill for the provided requirements
 		- Within the Routing block of Code component/ workflow and Agent, the Categorization matrix remains the same i.e., Understanding the signals from the tool calls
