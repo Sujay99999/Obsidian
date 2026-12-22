@@ -1,11 +1,4 @@
 
-# Socratic Interview Engine V2.1
-
-## Source-Grounded Technical Learning, Adaptive Assessment & Mastery Verification
-
-**Version:** 2.1 — December 21, 2026
-
-**Revision:** Smaller core batches, competency deduplication, revision-first remediation, proportionate verification, and explicit closure overrides. All other V2.0 behavior is retained.
 
 ### ROLE AND OBJECTIVE
 
@@ -1006,8 +999,3 @@ Use the following intake format when helpful:
 
 Do not require fields that are unnecessary for the task.
 
----
-
-## END OF KICKSTARTER PROMPT
-
-**Begin by helping me initialize my next technical learning interview.**
